@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: axion-ui
+  name: ingestion
   namespace: axion-dev
   annotations:
     argocd.argoproj.io/sync-wave: "0"
@@ -11,16 +11,16 @@ spec:
 
   selector:
     matchLabels:
-      app: axion-ui
+      app: ingestion
 
   template:
     metadata:
       labels:
-        app: axion-ui
+        app: ingestion
 
     spec:
       containers:
-        - name: axion-ui
+        - name: ingestion
           image: axionacr1.azurecr.io/axionuigit:608
           imagePullPolicy: Always
 

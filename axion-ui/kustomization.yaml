@@ -7,6 +7,6 @@ resources:
   - service.yaml
 
 images:
-  - name: axionacr1.azurecr.io/axionuigit
-    newName: axionacr1.azurecr.io/axionuigit
-    newTag: "608"
+  - name: axionacr1.azurecr.io/axioningestionservicegit
+    newName: axionacr1.azurecr.io/axioningestionservicegit
+    newTag: "627"
