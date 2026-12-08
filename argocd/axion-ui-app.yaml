@@ -10,7 +10,7 @@ spec:
   source:
     repoURL: https://github.com/RufTuf/Axion-Kubernetes-Manifests.git
     targetRevision: main
-    path: argocd/axion-ui-app.yaml
+    path: axion-ui
 
   destination:
     server: https://kubernetes.default.svc
