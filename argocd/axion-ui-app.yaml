@@ -1,7 +1,7 @@
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
-  name: axion-ui
+  name: ingestion
   namespace: argocd
 
 spec:
