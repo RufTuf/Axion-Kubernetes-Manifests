@@ -8,9 +8,9 @@ spec:
   project: default
 
   source:
-    repoURL: https://kapil-devops-labs@dev.azure.com/kapil-devops-labs/Axion%20Platform/_git/axion-ingestion-service.git
+    repoURL: https://github.com/RufTuf/Axion-Kubernetes-Manifests.git
     targetRevision: main
-    path: .github/workflows
+    path: argocd/axion-ui-app.yaml
 
   destination:
     server: https://kubernetes.default.svc
