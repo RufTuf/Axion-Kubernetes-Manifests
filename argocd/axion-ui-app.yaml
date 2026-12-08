@@ -1,3 +1,4 @@
+
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
@@ -10,7 +11,7 @@ spec:
   source:
     repoURL: https://github.com/RufTuf/Axion-Kubernetes-Manifests.git
     targetRevision: main
-    path: ingestion
+    path: axion-ui
 
   destination:
     server: https://kubernetes.default.svc
@@ -20,6 +21,5 @@ spec:
     automated:
       prune: true
       selfHeal: true
-
     syncOptions:
       - CreateNamespace=true
