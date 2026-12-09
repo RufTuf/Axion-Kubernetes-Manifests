@@ -9,4 +9,4 @@ resources:
 images:
   - name: axionacr1.azurecr.io/axioningestionservicegit
     newName: axionacr1.azurecr.io/axioningestionservicegit
-    newTag: "627"
+    newTag: "628"
